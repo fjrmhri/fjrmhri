@@ -1,32 +1,23 @@
-<div align="center" style="background:#000; padding: 32px; border-radius: 18px; color:#fff; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-  <img src="./images/banner.jpg" width="100%" style="border-radius: 12px; filter: grayscale(100%); opacity: 0.95;" alt="Black and white banner" />
-</div>
+<p align="center">
+  <img src="./images/banner.jpg" width="100%" alt="Banner fjrmhri" />
+</p>
 
----
+## Fajar Muhairi
 
-### GitHub Stats Wall
+Saya membangun aplikasi web, alat baris perintah, dan sistem NLP. Fokus saya: NLP dan ML, pengembangan web full-stack, dan keamanan defensif.
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; background:#111; padding: 28px; border-radius: 18px;">
-  <div style="flex: 1; min-width: 300px; max-width: 48%; background:#000; padding: 16px; border-radius: 14px;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=fjrmhri&theme=graywhite&hide_border=true" width="100%" alt="GitHub streak" />
-  </div>
-  <div style="flex: 1; min-width: 300px; max-width: 48%; background:#000; padding: 16px; border-radius: 14px;">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fjrmhri&theme=graywhite" width="100%" alt="Profile details" />
-  </div>
-</div>
+## Proyek pilihan
 
----
+| Proyek | Deskripsi | Teknologi |
+| --- | --- | --- |
+| [secguard-cli](https://github.com/fjrmhri/secguard-cli) | Alat baris perintah offline untuk mengaudit rahasia yang tertanam dan konfigurasi container, SSH, dan nginx yang berisiko. Dipasang lewat Homebrew. | Go |
+| [Deteksi_Hoaks_V1](https://github.com/fjrmhri/Deteksi_Hoaks_V1) | Pemeriksa hoaks berita berbahasa Indonesia dengan model IndoBERT, BERTopic, dan pencarian artikel cek fakta Mafindo. | IndoBERT, BERTopic, RAG |
+| [Medicalist](https://github.com/fjrmhri/Medicalist) | Template aplikasi apotek: aplikasi mobile untuk pasien dan dasbor web untuk admin dalam satu proyek Firebase. | Expo, Next.js, Firebase |
+| [Pomo-Pixel](https://github.com/fjrmhri/Pomo-Pixel) | Timer pomodoro bergaya pixel art dengan musik lofi, statistik fokus, dan integrasi GitHub. | Next.js, Firebase |
+| [desktop-pixel](https://github.com/fjrmhri/desktop-pixel) | Wallpaper desktop pixel art interaktif dengan cuaca dan waktu nyata serta widget produktivitas. | JavaScript |
+| [Rampung](https://github.com/fjrmhri/Rampung) | Pencatat pengeluaran bersama dalam grup dengan saran pelunasan utang seminimal mungkin. | Next.js, Supabase |
+| [hartwell-affair](https://github.com/fjrmhri/hartwell-affair) | Game detektif noir berbahasa Indonesia dengan tujuh plotwist dan delapan ending. | React, Zustand |
 
-### Contribution Flow
+## Kontak
 
-<div align="center" style="background:#000; padding: 22px; border-radius: 18px;">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fjrmhri&bg_color=000000&color=ffffff&line=ffffff&point=cccccc&area_color=ffffff&hide_border=true" width="100%" alt="Contribution graph" />
-</div>
-
----
-
-### Tech Quote
-
-> _"First, solve the problem. Then, write the code." – John Johnson_
-
----
+GitHub: [@fjrmhri](https://github.com/fjrmhri)
